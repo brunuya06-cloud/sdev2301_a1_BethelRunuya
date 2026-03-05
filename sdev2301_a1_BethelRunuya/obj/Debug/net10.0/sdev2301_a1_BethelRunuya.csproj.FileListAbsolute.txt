@@ -1,0 +1,14 @@
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\bin\Debug\net10.0\sdev2301_a1_BethelRunuya.exe
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\bin\Debug\net10.0\sdev2301_a1_BethelRunuya.deps.json
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\bin\Debug\net10.0\sdev2301_a1_BethelRunuya.runtimeconfig.json
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\bin\Debug\net10.0\sdev2301_a1_BethelRunuya.dll
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\bin\Debug\net10.0\sdev2301_a1_BethelRunuya.pdb
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\sdev2301_a1_BethelRunuya.GeneratedMSBuildEditorConfig.editorconfig
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\sdev2301_a1_BethelRunuya.AssemblyInfoInputs.cache
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\sdev2301_a1_BethelRunuya.AssemblyInfo.cs
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\sdev2301_a1_BethelRunuya.csproj.CoreCompileInputs.cache
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\sdev2301_a1_BethelRunuya.dll
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\refint\sdev2301_a1_BethelRunuya.dll
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\sdev2301_a1_BethelRunuya.pdb
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\sdev2301_a1_BethelRunuya.genruntimeconfig.cache
+C:\sdev2301_a1_BethelRunuya\sdev2301_a1_BethelRunuya\obj\Debug\net10.0\ref\sdev2301_a1_BethelRunuya.dll
